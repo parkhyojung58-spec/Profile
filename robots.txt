@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parkhyojung58-spec.github.io/sitemap.xml
