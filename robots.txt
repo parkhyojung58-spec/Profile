@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://parkhyojung58-spec.github.io/sitemap.xml
+Sitemap: https://parkhyojung58-spec.github.io/Profile/sitemap.xml
