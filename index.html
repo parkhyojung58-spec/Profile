@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>박효정 · AI·MICE 전문강사 | 과정평가형 컨벤션기획사 2급 전임강사(아라평생교육원) · 지자체 특강</title>
-<meta name="description" content="AI·MICE 전문강사 박효정(아라평생교육원 이사·과정평가형 컨벤션기획사 2급 전임강사). 컨벤션기획사 2급 응시자 전원 100% 합격 지도, 내부평가·외부평가 실기 대비, 지자체·관광공사·대학·기업 AI 실무 특강, MICE 행사 기획·운영, 호텔 PMS 교육. 저서 『행사를 넘어 도시를 남기는 MICE·관광 트렌드 & AI 기획 키트』. 특강 문의 desk@arago.co.kr.">
+<meta name="description" content="AI·MICE 전문강사 박효정(아라평생교육원 이사·과정평가형 컨벤션기획사 2급 전임강사). 컨벤션기획사 2급 응시자 전원 100% 합격 지도, 내부평가·외부평가 실기 대비, 지자체·관광공사·대학·기업 AI 실무 특강, MICE 행사 기획·운영, 호텔 PMS 교육. 전자책 저서 4권, AI 인터랙티브 웹앱 「MICE MBTI」 체험. 특강 문의 desk@arago.co.kr.">
 <meta name="author" content="박효정">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#FAF8F5">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="박효정 · AI·MICE 전문강사">
 <meta property="og:title" content="박효정 · AI·MICE 전문강사">
-<meta property="og:description" content="아라평생교육원 과정평가형 컨벤션기획사 2급 전임강사 · 응시자 전원 100% 합격 지도 · 지자체·관광공사·대학 AI·MICE 특강 · 저서 『행사를 넘어 도시를 남기는 MICE·관광 트렌드 & AI 기획 키트』">
+<meta property="og:description" content="아라평생교육원 과정평가형 컨벤션기획사 2급 전임강사 · 응시자 전원 100% 합격 지도 · 지자체·관광공사·대학 AI·MICE 특강 · 전자책 저서 4권 · AI 체험 웹앱 「MICE MBTI」">
 <meta property="og:image" content="https://parkhyojung58-spec.github.io/Profile/profile-crop.jpg">
 <meta property="og:url" content="https://parkhyojung58-spec.github.io/Profile/">
 <meta name="twitter:card" content="summary_large_image">
@@ -174,6 +174,36 @@ ul{margin:0;padding:0;list-style:none}
 .book-list li::before{content:"";position:absolute;left:0;top:.66em;width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.75}
 .book-meta{font-size:.85rem;color:var(--ink-faint);margin-bottom:1.1rem}
 .book-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.book-grid{display:grid;gap:clamp(13px,2vw,20px);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:clamp(14px,2.2vw,22px)}
+.book-item{display:flex;flex-direction:column;gap:.6rem;padding:1.55rem 1.4rem 1.4rem}
+.book-thumb{width:min(150px,52%);margin:0 auto .35rem;border-radius:8px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 16px 32px -20px rgba(59,55,51,.55)}
+.book-thumb img{width:100%;height:auto}
+.book-thumb-text{aspect-ratio:2/3;background:linear-gradient(158deg,#F7F1E8 0%,#E9EFE5 100%);display:flex;flex-direction:column;justify-content:space-between;padding:1.05rem .95rem;text-align:left}
+.book-thumb-text .bt-kicker{font-size:.55rem;letter-spacing:.16em;color:var(--sage-deep);font-weight:700}
+.book-thumb-text strong{font-family:var(--serif);font-weight:400;font-size:1rem;line-height:1.45;color:var(--ink)}
+.book-thumb-text .bt-author{font-size:.7rem;color:var(--ink-soft);letter-spacing:.08em}
+.book-item .book-kicker{font-size:.72rem}
+.book-item h3{font-size:1.04rem;line-height:1.48}
+.book-item .book-sub{margin-bottom:0;font-size:.9rem}
+.book-item .book-meta{margin-bottom:0;font-size:.79rem;line-height:1.65}
+.book-item .book-actions{margin-top:auto;padding-top:.3rem}
+.nowrap{white-space:nowrap}
+
+/* AI 체험 웹앱 */
+.lab-card{display:grid;gap:clamp(20px,3.5vw,40px);padding:clamp(20px,3vw,34px);align-items:center;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.lab-card{grid-template-columns:minmax(0,280px) minmax(0,1fr)}}
+.lab-preview{margin:0 auto;width:min(280px,100%);border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 24px 48px -26px rgba(59,55,51,.55)}
+.lab-preview img{width:100%;height:auto}
+.lab-kicker{font-size:.76rem;letter-spacing:.14em;color:var(--gold);font-weight:700}
+.lab-title{font-size:clamp(1.28rem,2.8vw,1.6rem);line-height:1.45;margin:.5rem 0 .3rem}
+.lab-sub{font-family:var(--serif);font-size:1.05rem;color:var(--sage-deep);margin-bottom:.7rem}
+.lab-desc{color:var(--ink-soft);font-size:.95rem;margin-bottom:.95rem}
+.lab-points{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.9rem}
+.lab-points li{font-size:.84rem;color:var(--sage-deep);background:var(--sage-soft);border:1px solid var(--sage-line);padding:.28rem .72rem;border-radius:999px;white-space:nowrap}
+.lab-note{font-size:.82rem;color:var(--ink-faint);margin-bottom:1.05rem}
+.lab-actions{display:flex;flex-wrap:wrap;gap:.5rem}
 
 /* 채널 */
 .channels{display:grid;gap:clamp(13px,2vw,20px);grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr))}
@@ -229,6 +259,7 @@ ul{margin:0;padding:0;list-style:none}
   <nav class="nav" aria-label="주요 섹션">
     <a href="#about">소개</a>
     <a href="#fields">강의</a>
+    <a href="#lab">체험</a>
     <a href="#book">저서</a>
     <a href="#channels">채널</a>
     <a href="#qa">FAQ</a>
@@ -289,7 +320,7 @@ ul{margin:0;padding:0;list-style:none}
           <p>티스토리 · 유튜브 · 인스타그램<br>매일 AI·MICE 콘텐츠 발행</p>
         </div>
         <div class="fact">
-          <span class="fact-num">2<small>권</small></span>
+          <span class="fact-num">4<small>권</small></span>
           <p>MICE·관광·AI 저서<br>전자책 출간(부크크·예스24)</p>
         </div>
         <div class="fact">
@@ -339,8 +370,8 @@ ul{margin:0;padding:0;list-style:none}
             <li><b>아라평생교육원 과정평가형 컨벤션기획사 2급 전임강사</b> · 응시자 전원 100% 합격 지도</li>
             <li><b>WTM · ITB · KOTFA</b> 국제 행사 진행</li>
             <li>『인도양의 꽃 몰디브』 한국어판 출간식 진행</li>
-            <li>저서 『행사를 넘어 도시를 남기는 MICE·관광 트렌드 &amp; AI 기획 키트』(2026)</li>
-            <li>저서 『관광학 ESG 소도시 MICE 1부』</li>
+            <li>저서 『비전공자도 바로 써먹는 생성형 AI 실무 가이드 ① 말 한마디로 일 시키는 법』·『② 구글 Flow AI 영상 제작 실무 가이드』(2026)</li>
+            <li>저서 『행사를 넘어 도시를 남기는 MICE·관광 트렌드 &amp; AI 기획 키트』(2026) · 『관광학 ESG 소도시 MICE 1부』</li>
             <li>티스토리 <b>AI MICE</b> 카테고리 · 유튜브 <b>@MICE-TEACHER</b> · 인스타그램 <b>@miceteacher</b> 운영</li>
           </ul>
         </aside>
@@ -396,13 +427,45 @@ ul{margin:0;padding:0;list-style:none}
     </div>
   </section>
 
+  <!-- AI 체험 웹앱 -->
+  <section class="section" id="lab">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Interactive</span>
+        <h2>AI 인터랙티브 웹앱 · 체험 사례</h2>
+        <p class="lead">직접 체험해 볼 수 있는 AI 진단 웹앱입니다. 32문항에 답하면 나에게 어울리는 MICE 직무 캐릭터를 알려 줍니다.</p>
+      </div>
+
+      <article class="card lab-card">
+        <figure class="lab-preview">
+          <img src="mice-mbti-preview.jpg" alt="「MICE MBTI — 나는 어떤 MICE 직무 캐릭터일까?」 시작 화면" width="420" height="531" loading="lazy">
+        </figure>
+        <div>
+          <span class="lab-kicker">AI 웹앱 체험</span>
+          <h3 class="lab-title">「MICE MBTI — 나는 어떤 MICE 직무 캐릭터일까?」</h3>
+          <p class="lab-sub">32문항으로 찾는 나의 MICE 직무 캐릭터</p>
+          <p class="lab-desc">32개의 질문에 답하면 16가지 MICE 직무 캐릭터 중 나에게 어울리는 유형을 진단하고, 추천 직무와 역량, MICE 경험 로드맵까지 한눈에 보여 줍니다.</p>
+          <ul class="lab-points" aria-label="구성">
+            <li>32문항 진단</li>
+            <li>16가지 직무 캐릭터</li>
+            <li>역량 · 경험 로드맵</li>
+          </ul>
+          <p class="lab-note">교육·체험용 콘텐츠이며, 응답은 저장되지 않습니다.</p>
+          <div class="lab-actions">
+            <a class="btn btn-primary btn-sm" href="https://aquamarine-bublanina-2427a8.netlify.app/" target="_blank" rel="noopener">MICE MBTI 체험하기 →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- 저서 -->
   <section class="section" id="book">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Book</span>
         <h2>출간 도서</h2>
-        <p class="lead">MICE·관광 트렌드와 AI 기획 프롬프트를 한 권에 묶은 실무 가이드입니다.</p>
+        <p class="lead">MICE·관광 트렌드부터 생성형 AI 실무·AI 영상 제작까지, 현장에서 바로 쓰는 전자책 4권입니다.</p>
       </div>
 
       <div class="card book-card">
@@ -410,7 +473,7 @@ ul{margin:0;padding:0;list-style:none}
           <img src="book-cover.jpg" alt="『행사를 넘어 도시를 남기는 MICE·관광 트렌드 &amp; AI 기획 키트』 표지" width="827" height="1169">
         </figure>
         <div>
-          <span class="book-kicker">2026 · 전자책</span>
+          <span class="book-kicker">2026.11 · 대표 저서</span>
           <h3 class="book-title">행사를 넘어 도시를 남기는<br>MICE·관광 트렌드 &amp; AI 기획 키트</h3>
           <p class="book-sub">실무자·지자체 담당자를 위한 2026 현장 실행 가이드</p>
           <ul class="book-list">
@@ -418,12 +481,52 @@ ul{margin:0;padding:0;list-style:none}
             <li>지자체·관광공사 담당자가 바로 쓰는 기획·제안·보고 문장과 프롬프트 예시</li>
             <li>“행사를 넘어 도시를 남기는” 유치 전략과 사후 성과 정리 방법</li>
           </ul>
-          <p class="book-meta">지은이 박효정 · 부크크 · 2026.11.26 · 전자책(EPUB) · 정가 3,000원 · ISBN 979-11-12-37738-8</p>
+          <p class="book-meta">지은이 박효정 · 부크크 · 2026.11.26 · 전자책(EPUB) · 정가 3,000원 · <span class="nowrap">ISBN 979-11-12-37738-8</span></p>
           <div class="book-actions">
             <a class="btn btn-primary btn-sm" href="https://bookk.co.kr/bookStore/6b06d1775a2214da53686168" target="_blank" rel="noopener">부크크에서 보기</a>
             <a class="btn btn-soft btn-sm" href="https://www.yes24.com/product/goods/202908470" target="_blank" rel="noopener">예스24에서 보기</a>
           </div>
         </div>
+      </div>
+
+      <div class="book-grid">
+        <article class="card book-item">
+          <figure class="book-thumb">
+            <img src="cover-ai-guide-1.jpg" alt="『비전공자도 바로 써먹는 생성형 AI 실무 가이드 ① 말 한마디로 일 시키는 법』 표지" width="480" height="679" loading="lazy">
+          </figure>
+          <span class="book-kicker">2026.12 · 전자책 ①</span>
+          <h3>비전공자도 바로 써먹는 생성형 AI 실무 가이드 ①<br>말 한마디로 일 시키는 법</h3>
+          <p class="book-sub">질문 3요소 하나로 메일·자료·기획이 달라진다</p>
+          <p class="book-meta">지은이 박효정 · 부크크 · 2026.12.23 발행 · 전자책(EPUB) · 정가 3,000원 · <span class="nowrap">ISBN 979-11-12-41045-0</span> · 부크크·예스24 외부유통 승인</p>
+          <div class="book-actions">
+            <a class="btn btn-primary btn-sm" href="https://bookk.co.kr/bookStore/6b2249b42826817051a6d90d" target="_blank" rel="noopener">부크크에서 보기</a>
+          </div>
+        </article>
+
+        <article class="card book-item">
+          <figure class="book-thumb">
+            <img src="cover-ai-guide-2.jpg" alt="『비전공자도 바로 써먹는 생성형 AI 실무 가이드 ② 구글 Flow AI 영상 제작 실무 가이드』 표지" width="480" height="720" loading="lazy">
+          </figure>
+          <span class="book-kicker">2026.12 · 전자책 ②</span>
+          <h3>비전공자도 바로 써먹는 생성형 AI 실무 가이드 ②<br>구글 Flow AI 영상 제작 실무 가이드</h3>
+          <p class="book-sub">8초 컷에서 30초 쇼츠까지 — 15초 영상의 문법</p>
+          <p class="book-meta">지은이 박효정 · 부크크 · 2026.12.28 발행 예정 · 전자책(EPUB) · 정가 3,000원 · <span class="nowrap">ISBN 979-11-12-41644-5</span> · 부크크 판매 중</p>
+          <div class="book-actions">
+            <a class="btn btn-primary btn-sm" href="https://bookk.co.kr/bookStore/6b28992a341151e961df4d42" target="_blank" rel="noopener">부크크에서 보기</a>
+          </div>
+        </article>
+
+        <article class="card book-item">
+          <figure class="book-thumb book-thumb-text" aria-hidden="true">
+            <span class="bt-kicker">TOURISM · ESG · MICE</span>
+            <strong>관광학 ESG<br>소도시 MICE 1부</strong>
+            <span class="bt-author">박효정 지음</span>
+          </figure>
+          <span class="book-kicker">전자책</span>
+          <h3>관광학 ESG 소도시 MICE 1부</h3>
+          <p class="book-sub">지속가능한 소도시 MICE·관광을 다룬 관광학 전자책</p>
+          <p class="book-meta">지은이 박효정 · 부크크 · 전자책 · <span class="nowrap">ISBN 979-11-12-1220-180-5</span></p>
+        </article>
       </div>
     </div>
   </section>
@@ -519,7 +622,7 @@ ul{margin:0;padding:0;list-style:none}
 
         <details>
           <summary><span class="q">Q</span><span>저서는 어디서 살 수 있나요?</span><span class="arrow" aria-hidden="true">⌄</span></summary>
-          <div class="a">『행사를 넘어 도시를 남기는 MICE·관광 트렌드 &amp; AI 기획 키트』는 부크크와 예스24에서 전자책(EPUB)으로, 『관광학 ESG 소도시 MICE 1부』는 부크크에서 판매 중입니다. 신간 정가는 3,000원이며 ISBN은 979-11-12-37738-8입니다.</div>
+          <div class="a">저서 4권 모두 전자책으로 출간되어 부크크에서 판매 중입니다. 『비전공자도 바로 써먹는 생성형 AI 실무 가이드 ① 말 한마디로 일 시키는 법』(ISBN 979-11-12-41045-0, 부크크·예스24 유통 승인)과 『② 구글 Flow AI 영상 제작 실무 가이드』(ISBN 979-11-12-41644-5, 2026-12-28 발행 예정), 『행사를 넘어 도시를 남기는 MICE·관광 트렌드 &amp; AI 기획 키트』(ISBN 979-11-12-37738-8)는 정가 각 3,000원(EPUB)입니다. 『관광학 ESG 소도시 MICE 1부』도 부크크에서 볼 수 있습니다.</div>
         </details>
       </div>
     </div>
@@ -536,12 +639,14 @@ ul{margin:0;padding:0;list-style:none}
           <div class="contact-list">
             <span>홈페이지 <a href="https://arago.co.kr" target="_blank" rel="noopener">arago.co.kr</a></span>
             <span>이메일 <a href="mailto:desk@arago.co.kr">desk@arago.co.kr</a></span>
+            <span>링크드인 <a href="https://www.linkedin.com/in/%ED%9A%A8%EC%A0%95-%EB%B0%95-56a139310/" target="_blank" rel="noopener">박효정 프로필</a></span>
             <span>아라평생교육원 · 서울 강남 · 출강 일정 협의</span>
           </div>
         </div>
         <div class="contact-actions">
           <a class="btn btn-primary" href="mailto:desk@arago.co.kr?subject=%5B%ED%8A%B9%EA%B0%95%20%EB%AC%B8%EC%9D%98%5D%20AI%C2%B7MICE%20%ED%8A%B9%EA%B0%95%20%EC%9D%BC%EC%A0%95%20%EB%AC%B8%EC%9D%98">메일로 문의하기</a>
           <a class="btn btn-soft" href="https://arago.co.kr" target="_blank" rel="noopener">arago.co.kr</a>
+          <a class="btn btn-soft" href="https://www.linkedin.com/in/%ED%9A%A8%EC%A0%95-%EB%B0%95-56a139310/" target="_blank" rel="noopener">LinkedIn 프로필</a>
         </div>
       </div>
     </div>
@@ -555,6 +660,7 @@ ul{margin:0;padding:0;list-style:none}
       <a href="https://ann012.tistory.com" target="_blank" rel="noopener">티스토리</a>
       <a href="https://www.youtube.com/@MICE-TEACHER" target="_blank" rel="noopener">유튜브</a>
       <a href="https://www.instagram.com/miceteacher/" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://www.linkedin.com/in/%ED%9A%A8%EC%A0%95-%EB%B0%95-56a139310/" target="_blank" rel="noopener">링크드인</a>
       <a href="https://arago.co.kr" target="_blank" rel="noopener">arago.co.kr</a>
     </p>
     <p>© 2026 박효정. 특강 문의 desk@arago.co.kr</p>
@@ -595,7 +701,8 @@ ul{margin:0;padding:0;list-style:none}
       "sameAs": [
         "https://ann012.tistory.com",
         "https://www.youtube.com/@MICE-TEACHER",
-        "https://www.instagram.com/miceteacher/"
+        "https://www.instagram.com/miceteacher/",
+        "https://www.linkedin.com/in/%ED%9A%A8%EC%A0%95-%EB%B0%95-56a139310/"
       ]
     },
     {
@@ -621,11 +728,51 @@ ul{margin:0;padding:0;list-style:none}
     },
     {
       "@type": "Book",
+      "@id": "https://bookk.co.kr/bookStore/6b2249b42826817051a6d90d#book",
+      "name": "비전공자도 바로 써먹는 생성형 AI 실무 가이드 ① 말 한마디로 일 시키는 법",
+      "alternateName": "말 한마디로 일 시키는 법",
+      "author": { "@id": "https://parkhyojung58-spec.github.io/Profile/#parkhyojeong" },
+      "bookFormat": "https://schema.org/EBook",
+      "inLanguage": "ko",
+      "isbn": "9791112410450",
+      "datePublished": "2026-12-23",
+      "publisher": { "@type": "Organization", "name": "부크크", "url": "https://bookk.co.kr" },
+      "url": "https://bookk.co.kr/bookStore/6b2249b42826817051a6d90d",
+      "offers": {
+        "@type": "Offer",
+        "price": "3000",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://bookk.co.kr/bookStore/6b2249b42826817051a6d90d"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bookk.co.kr/bookStore/6b28992a341151e961df4d42#book",
+      "name": "비전공자도 바로 써먹는 생성형 AI 실무 가이드 ② 구글 Flow AI 영상 제작 실무 가이드",
+      "alternateName": "구글 Flow AI 영상 제작 실무 가이드",
+      "author": { "@id": "https://parkhyojung58-spec.github.io/Profile/#parkhyojeong" },
+      "bookFormat": "https://schema.org/EBook",
+      "inLanguage": "ko",
+      "isbn": "9791112416445",
+      "datePublished": "2026-12-28",
+      "publisher": { "@type": "Organization", "name": "부크크", "url": "https://bookk.co.kr" },
+      "url": "https://bookk.co.kr/bookStore/6b28992a341151e961df4d42",
+      "offers": {
+        "@type": "Offer",
+        "price": "3000",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://bookk.co.kr/bookStore/6b28992a341151e961df4d42"
+      }
+    },
+    {
+      "@type": "Book",
       "@id": "https://parkhyojung58-spec.github.io/Profile/#book-esg",
       "name": "관광학 ESG 소도시 MICE 1부",
       "author": { "@id": "https://parkhyojung58-spec.github.io/Profile/#parkhyojeong" },
       "inLanguage": "ko",
-      "isbn": "979112201805",
+      "isbn": "9791112201805",
       "publisher": { "@type": "Organization", "name": "부크크", "url": "https://bookk.co.kr" }
     },
     {
@@ -680,7 +827,7 @@ ul{margin:0;padding:0;list-style:none}
         {
           "@type": "Question",
           "name": "저서는 어디서 살 수 있나요?",
-          "acceptedAnswer": { "@type": "Answer", "text": "『행사를 넘어 도시를 남기는 MICE·관광 트렌드 & AI 기획 키트』는 부크크와 예스24에서 전자책(EPUB)으로, 『관광학 ESG 소도시 MICE 1부』는 부크크에서 판매 중입니다. 신간 정가는 3,000원, ISBN은 979-11-12-37738-8입니다." }
+          "acceptedAnswer": { "@type": "Answer", "text": "저서 4권 모두 전자책으로 출간되어 부크크에서 판매 중입니다. 『비전공자도 바로 써먹는 생성형 AI 실무 가이드 ① 말 한마디로 일 시키는 법』(ISBN 979-11-12-41045-0, 부크크·예스24 유통 승인)과 『② 구글 Flow AI 영상 제작 실무 가이드』(ISBN 979-11-12-41644-5, 2026-12-28 발행 예정), 『행사를 넘어 도시를 남기는 MICE·관광 트렌드 & AI 기획 키트』(ISBN 979-11-12-37738-8)는 정가 각 3,000원(EPUB)입니다. 『관광학 ESG 소도시 MICE 1부』도 부크크에서 볼 수 있습니다." }
         }
       ]
     },
